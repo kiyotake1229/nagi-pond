@@ -96,7 +96,7 @@ App Store への申請手順は **[ios-app/岩崎さんへの引き渡し手順.
 
 1. `index.html` を直す
 2. 自動テストを流す: `node tools/test.mjs`（全件合格を確かめる）
-3. ローカルで確認する: `python3 -m http.server 8791` → http://localhost:8791/
+3. ローカルで確認する: `python3 -m http.server 8792` → http://localhost:8792/
 4. GitHub に push すると、数分で Web 公開版が更新され、iOS のビルド確認も自動で走る
 5. iOS に反映する: `ios-app/` で `npm run sync` → Xcode で再ビルド
 6. 確認用URLを更新する: `bash tools/make-artifact.sh 出力先.html` で作ったファイルを、同じ Artifact に載せ直す
