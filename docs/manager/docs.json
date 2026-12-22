@@ -1,8 +1,18 @@
 {
-  "next_no": 36,
-  "total": 35,
-  "generated_at": "2026-12-15T11:20:16.172138",
+  "next_no": 37,
+  "total": 36,
+  "generated_at": "2026-12-23T00:50:17.995569",
   "documents": [
+    {
+      "no": 36,
+      "date": "2026-12-23",
+      "type": "BUG",
+      "category": "PWA",
+      "title": "ほかのアプリの控えを消していた不具合",
+      "filename": "20261223_BUG_0036_PWA_ほかのアプリの控えを消していた不具合.md",
+      "extension": "md",
+      "summary": "「凪の池」の Service Worker（`sw.js`）は、有効になる時に「今の名前以外の控え（キャッシュ）を全部消す」作りだった。ブラウザの控え（Cache Storage）は、公開先（`https://kiyotake1229.github.io`）ごとに1つで、フォルダ（`/nagi-pond/`）ごとには分かれない。そのため、凪の池を初めて開いた時と、凪の池の版が上がった時に、同じブラ"
+    },
     {
       "no": 35,
       "date": "2026-12-15",
